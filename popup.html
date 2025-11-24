@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volume Overlay</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <h3>Volume Control</h3>
+      <button id="open-settings" class="settings-btn" title="Settings">⚙️</button>
+    </div>
+    
+    <div class="slider_display">
+      <input id="vol" type="range" min="0" max="200" step="1">
+      <span id="vol-output">100</span>
+    </div>
+    <div class="row">
+      <button id="down">−</button>
+      <button id="mute">Mute</button>
+      <button id="up">+</button>
+    </div>
+    
+    <div class="quick-buttons">
+      <button class="quick" data-value="5">5%</button>
+      <button class="quick" data-value="10">10%</button>
+      <button class="quick" data-value="25">25%</button>
+      <button class="quick" data-value="50">50%</button>
+      <button class="quick" data-value="75">75%</button>
+      <button class="quick" data-value="100">100%</button>
+      <button class="quick" data-value="150">150%</button>
+      <button class="quick" data-value="200">200%</button>
+    </div>
+    <button id="show-panel">Show / Hide panel</button>
+    <div>Current: <span id="current-vol">100%</span></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

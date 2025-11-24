@@ -1,0 +1,36 @@
+#volume-panel {
+  position: fixed;
+  right: 18px;
+  top: 58px;
+  background: rgba(0,0,0,0.3);
+  color: white;
+  padding: 6px 6px;
+  border-radius: 10px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  z-index: 2147483647;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+
+#volume-panel button {
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 18px;
+  padding: 6px;
+  cursor: pointer;
+}
+
+#volume-panel button:hover {
+  background: rgba(255,255,255,0.08);
+  transform: translateY(-1px);
+}
+
+#vol-label {
+  font-weight: 700;
+  margin-left: 4px;
+  min-width: 48px;
+  text-align: center;
+  font-size: 13px;
+}

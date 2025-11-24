@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Persistent Volume Overlay",
+  "version": "2.0",
+  "description": "Advanced volume controller with customizable boost (up to 500%)",
+  "icons": {
+    "16": "icons/16v2.png",
+    "48": "icons/48v2.png",
+    "128": "icons/128v2.png"
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": { 
+    "default_popup": "popup.html",
+    "default_title": "Volume Overlay"
+  },
+  "content_scripts": [
+    { 
+      "matches": ["<all_urls>"], 
+      "js": ["content.js"], 
+      "css": ["style.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["content.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
